@@ -28,6 +28,9 @@ jobs:
         with:
           python-version: '3.x'
 
+      - name: Test GFW list parser
+        run: python -m unittest discover -s tests -v
+
       - name: Parse GFWList
         run: python scripts/gfwlist_parser.py${{ inputs.rebuild && ' --rebuild' || '' }}
 

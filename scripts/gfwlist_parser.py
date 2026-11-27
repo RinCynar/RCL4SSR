@@ -157,11 +157,22 @@ def apply_exclusions(rules, suffix_exact, keywords):
     return out
 
 
+def remove_preserved_duplicates(rules, lines, marker_idx, end_idx):
+    """Keep the hand-maintained sections authoritative for exact duplicates."""
+    preserved = {
+        line.strip()
+        for line in lines[:marker_idx] + lines[end_idx:]
+        if line.strip() and not line.lstrip().startswith("#")
+    }
+    return set(rules) - preserved
+
+
 def build_section(rules, legacy_rules=None):
     """生成新 GFW 段；gfwlist.start/end 固定放段首/段尾。
 
     - 默认(合并模式)：新段 = 官方 gfwlist ∪ 旧 GFW 段条目，规则只增不减，
       避免官方 gfwlist 近年大幅精简导致自用规则骤减。
+    - GFW 段会排除文件其他区域已存在的完全相同规则，避免重复加载。
     - --rebuild：完全用官方 gfwlist 重建。
     """
     merged = set(rules) if legacy_rules is None else set(rules) | set(legacy_rules)
@@ -229,6 +240,8 @@ def main():
     base = set(rules)
     if legacy is not None:
         base |= set(legacy)
+
+    base = remove_preserved_duplicates(base, lines, marker_idx, end_idx)
 
     excluded = 0
     if not args.no_exclude:
