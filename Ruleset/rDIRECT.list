@@ -3,3 +3,17 @@ DOMAIN-KEYWORD,gryphline
 DOMAIN-KEYWORD,autopatch
 DOMAIN-KEYWORD,hypergryph
 DOMAIN-KEYWORD,hoyoverse
+
+# Arknights: Endfield observed Wi-Fi destinations
+DOMAIN,beyond.hg-cdn.com
+DOMAIN,dl.listdl.com
+DOMAIN-SUFFIX,gaming-sdk.com
+DOMAIN,android.crashsight.wetest.net
+DOMAIN,isojnd.launches.appsflyersdk.com
+DOMAIN,isojnd.inapps.appsflyersdk.com
+DOMAIN,isojnd.cdn-settings.appsflyersdk.com
+DOMAIN,isojnd.attr.appsflyersdk.com
+DOMAIN,isojnd.conversions.appsflyersdk.com
+DOMAIN,isojnd.register.appsflyersdk.com
+DOMAIN,geller-pa.googleapis.com
+DOMAIN,clientauthconfig.googleapis.com
