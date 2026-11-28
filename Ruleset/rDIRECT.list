@@ -6,6 +6,7 @@ DOMAIN-KEYWORD,hoyoverse
 
 # Arknights: Endfield observed Wi-Fi destinations
 DOMAIN,dl.listdl.com
+DOMAIN,glcs.listdl.com
 DOMAIN-SUFFIX,gaming-sdk.com
 DOMAIN,android.crashsight.wetest.net
 DOMAIN,isojnd.launches.appsflyersdk.com
