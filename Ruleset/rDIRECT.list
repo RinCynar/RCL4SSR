@@ -5,6 +5,10 @@ DOMAIN-KEYWORD,hypergryph
 DOMAIN-KEYWORD,hoyoverse
 DOMAIN-SUFFIX,starrails.com
 
+# HSR/Endfield Aliyun JP game server IPs (direct — proxy path breaks game UDP)
+IP-CIDR,47.74.0.0/15,no-resolve
+IP-CIDR,47.91.0.0/16,no-resolve
+
 # Arknights: Endfield observed Wi-Fi destinations
 DOMAIN,dl.listdl.com
 DOMAIN,glcs.listdl.com
