@@ -6,3 +6,5 @@ DOMAIN,beyond.hg-cdn.com
 DOMAIN-SUFFIX,recaptcha.net
 # NVIDIA global CDN portal (Akamai) — direct blocked, needs stable proxy
 DOMAIN-SUFFIX,nvidia.com
+# Google download servers — direct (GoogleCN) times out, needs proxy
+DOMAIN-SUFFIX,dl.google.com
