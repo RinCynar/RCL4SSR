@@ -4,3 +4,5 @@ DOMAIN-SUFFIX,gfiber.com
 DOMAIN-SUFFIX,rexwe.net
 DOMAIN,beyond.hg-cdn.com
 DOMAIN-SUFFIX,recaptcha.net
+# NVIDIA global CDN portal (Akamai) — direct blocked, needs stable proxy
+DOMAIN-SUFFIX,nvidia.com
