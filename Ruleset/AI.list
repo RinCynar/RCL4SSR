@@ -19,6 +19,8 @@ DOMAIN,generativelanguage.googleapis.com
 DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,oauth2.googleapis.com
+# Gemini 客户端地区可用性判定端点
+DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,notebooklm.google.com
 DOMAIN,sydney.bing.com
 DOMAIN-SUFFIX,ai.azure.com
