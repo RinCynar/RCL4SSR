@@ -20,20 +20,28 @@ dns:
   respect-rules: true
   prefer-h3: true
   use-system-hosts: true
+  # 解析 DoH/DoT 服务器域名本身，必须为 IP（境内）
   default-nameserver:
     - 223.5.5.5
     - 223.6.6.6
-    - 2400:3200::1
-    - 2001:4860:4860::8888
+    - 119.29.29.29
+  # 代理节点域名解析（respect-rules 要求必填；节点域名国内可解析，用境内）
   proxy-server-nameserver:
     - 223.5.5.5
     - 223.6.6.6
+  # 直连域名（国服游戏/国内服务）解析 → 境内加密 DNS（DoT），防明文 UDP 污染
   direct-nameserver:
-    - 223.5.5.5
-    - 223.6.6.6
+    - tls://223.5.5.5
+    - tls://223.6.6.6
+    - tls://1.12.12.12
+  # 主 DNS（代理域名/未匹配域名）→ 境外，防 DNS 泄漏（境外域名绝不漏到境内）
   nameserver:
-    - 223.5.5.5
-    - 223.6.6.6
+    - https://dns.google/dns-query
+    - https://cloudflare-dns.com/dns-query
+  # 境外域名兜底复核 → 境外，防污染
+  fallback:
+    - https://dns.google/dns-query
+    - https://cloudflare-dns.com/dns-query
 unified-delay: true
 geodata-mode: true
 geodata-loader: memconservative
