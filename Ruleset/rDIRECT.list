@@ -2,7 +2,6 @@ DOMAIN-KEYWORD,maj-soul
 DOMAIN-KEYWORD,gryphline
 DOMAIN-KEYWORD,autopatch
 DOMAIN-KEYWORD,hypergryph
-DOMAIN-KEYWORD,hoyoverse
 DOMAIN-SUFFIX,starrails.com
 
 # 个人站点主域及其余子域直连（tv.rincynar.top 走代理，例外规则在路由器自定义规则顶部）
