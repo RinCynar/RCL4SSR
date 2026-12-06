@@ -7,6 +7,9 @@ DOMAIN-SUFFIX,starrails.com
 # 个人站点主域及其余子域直连（tv.rincynar.top 走代理，例外规则在路由器自定义规则顶部）
 DOMAIN-SUFFIX,rincynar.top
 
+# OpenCode remote control 隧道（内网穿透，国内可直连，勿走代理）
+DOMAIN-SUFFIX,opentunnel.xyz
+
 # HSR/Endfield Aliyun JP game server IPs (direct — proxy path breaks game UDP)
 IP-CIDR,47.74.0.0/15,no-resolve
 IP-CIDR,47.91.0.0/16,no-resolve
