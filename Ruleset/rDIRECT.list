@@ -25,3 +25,8 @@ DOMAIN,isojnd.cdn-settings.appsflyersdk.com
 DOMAIN,isojnd.attr.appsflyersdk.com
 DOMAIN,isojnd.conversions.appsflyersdk.com
 DOMAIN,isojnd.register.appsflyersdk.com
+
+# GitHub 资源 CDN 直连：覆盖 raw / release-assets / objects / codeload 等所有
+# githubusercontent 子域。国内对 github.com 走代理，但这些资源直连（v4）更快
+# （实测 ~8MB/s，v4 直连间歇性 SNI 阻断，失败时可回退代理）。
+DOMAIN-SUFFIX,githubusercontent.com
