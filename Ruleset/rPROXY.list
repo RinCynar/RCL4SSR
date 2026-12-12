@@ -1,4 +1,3 @@
-# 米哈游国际服 登录/验证/公告/SDK/云游戏 API（走代理，解决国际服连不上；对战 UDP 靠 IP 段直连不受影响）
 DOMAIN-SUFFIX,hoyoverse.com
 DOMAIN-SUFFIX,zenlesszonezero.com
 DOMAIN-SUFFIX,hoyo.link
@@ -7,7 +6,5 @@ DOMAIN-SUFFIX,gfiber.com
 DOMAIN-SUFFIX,rexwe.net
 DOMAIN,beyond.hg-cdn.com
 DOMAIN-SUFFIX,recaptcha.net
-# NVIDIA global CDN portal (Akamai) — direct blocked, needs stable proxy
 DOMAIN-SUFFIX,nvidia.com
-# Google download servers — direct (GoogleCN) times out, needs proxy
 DOMAIN-SUFFIX,dl.google.com
